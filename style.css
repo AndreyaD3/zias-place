@@ -916,6 +916,11 @@ textarea:focus {
     color: #ccc;
   }
 
+  /* serving-size notes under prices are too long for the 80px column, so let them wrap */
+  .dish-price .size-desc {
+    white-space: normal;
+  }
+
   .menu-section {
     margin-bottom: 15px;
   }
